@@ -11,6 +11,7 @@ groupadd -g 1107 archive ; useradd -M -s /sbin/nologin -d / -u 1107 -g 1107 arch
 
 groupadd -g 1200 plex ; useradd -M -s /sbin/nologin -d / -u 1200 -g 1200 plex
 groupadd -g 1201 sabnzbd ; useradd -M -s /sbin/nologin -d / -u 1201 -g 1201 sabnzbd
-groupadd -g 1203 sickchill ; useradd -M -s /sbin/nologin -d / -u 1203 -g 1203 sickchill
+groupadd -g 1204 sickgear ; useradd -M -s /sbin/nologin -d / -u 1204 -g 1204 sickgear
 
 usermod -a -G misc,music,download,tv,movie,tmp,save,archive alex
+usermod -a -G plex,sabnzbd,sickgear alex

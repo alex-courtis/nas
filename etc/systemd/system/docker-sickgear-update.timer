@@ -1,5 +1,5 @@
 [Unit]
-Description=daily sickchill docker update
+Description=daily sickgear docker update
 
 [Timer]
 OnCalendar=*-*-* 11:00:00
