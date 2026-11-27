@@ -1,0 +1,10 @@
+[Unit]
+Description=daily music-assistant docker update
+
+[Timer]
+OnCalendar=*-*-* 12:00:00
+RandomizedDelaySec=360
+Persistent=true
+
+[Install]
+WantedBy=timers.target

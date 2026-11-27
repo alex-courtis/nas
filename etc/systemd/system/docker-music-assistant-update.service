@@ -1,0 +1,7 @@
+[Unit]
+Description=music-assistant docker update
+Wants=docker.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/docker-music-assistant.sh
